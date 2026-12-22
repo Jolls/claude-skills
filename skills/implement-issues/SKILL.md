@@ -20,7 +20,7 @@ Run `/update-issue <NNN>` on **every** issue, even clear ones, so each can be pl
 
 ## 2. Evaluate each issue
 
-Run `/evaluate-issue <NNN>` on every issue; it sets the model/level for each group's planning agent. For a bundle, combine: model = higher tier if *any* member trips it; level = the highest (or name both and pick).
+Run `/evaluate-issue <NNN>` on every issue; it sets the model/level for each group's planning agent (minimum Sonnet 5.6 medium). For a bundle, combine: model = higher tier if *any* member trips it; level = the highest (or name both and pick).
 
 ## 3. Plan each group — parallel agents
 
@@ -44,7 +44,7 @@ Ask each open question with `AskUserQuestion`, one per item, concrete options (n
 
 ## 5. Implement sequentially — uncommitted
 
-Continue in this session; no sub-agent. If a plan needs much higher effort than this session (e.g. schema/auth-heavy), ask the user rather than implementing it at low effort.
+Continue in this session; no sub-agent. If a plan needs much higher effort than this session (e.g. schema/auth-heavy), ask the user rather than implementing it at the current level.
 
 **Unplanned judgment call:** don't guess. If it only needs the user's call, use `AskUserQuestion`. If framing the options needs investigation, spawn one narrow high-effort Agent for *that question only*, then ask.
 
